@@ -8,7 +8,7 @@ authors = [
 ]
 requires-python = '>=3.13,<4.0'
 dependencies = [
-    'Django>=5.2,<6.0',
+    'Django>=5.2.20,<6.0',
     'click>=8.1.2,<9.0.0',
     'django-map-widgets>=0.6.0,<0.7.0',
     'djangorestframework>=3.18.1,<4.0.0',
